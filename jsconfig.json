@@ -1,0 +1,5 @@
+// intellisense & intelligent code completion (auto completion)
+
+{
+    "include": ["./node_modules/cypress", "cypress/**/*.js"]
+}

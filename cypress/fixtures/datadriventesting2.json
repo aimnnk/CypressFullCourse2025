@@ -1,0 +1,18 @@
+[
+  {
+  "skill1": "standard_user",
+  "skill2": "secret_sauce",
+  "channel": "testers talks"
+  },
+
+  {
+    "skill1": "locked_out_user",
+    "skill2": "secret_sauce",
+    "channel": "testers talks"
+  },
+  {
+    "skill1": "problem_user",
+    "skill2": "secret_sauce",
+    "channel": "testers talks"
+  }
+]
